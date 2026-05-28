@@ -1,0 +1,67 @@
+# <项目名>
+
+> 一行说明：这个项目是什么，给谁用。
+
+## 给 AI agent 看的入口
+
+本文件遵循 [AGENTS.md 标准](https://agents.md/)。Cursor / Claude Code / Codex / GitHub Copilot 进入本仓时会自动读取。
+
+## 项目类型
+
+- 主语言：<Python / TypeScript / C++ / 其他>
+- 框架：<...>
+- 运行时：<node 20+ / python 3.12+ / UE 5.x>
+
+## 快速跑起来
+
+```bash
+# 安装依赖
+<install-cmd>
+
+# 跑开发模式
+<dev-cmd>
+
+# 跑测试
+<test-cmd>
+```
+
+## 目录速查
+
+```
+<repo-root>/
+├── src/              <- 主代码
+├── tests/            <- 测试
+├── docs/             <- 文档
+└── ...
+```
+
+## 编码风格
+
+- 跟随个人 base（`~/.codebuddy/rules/*-preferences.md`）
+- 项目特殊约定：<在这里覆盖 / 补充>
+
+## 提交规范
+
+- Conventional Commits（见 `~/.codebuddy/skills/git-helper/SKILL.md`）
+- 项目特殊：<例如必须带 issue id>
+
+## 测试要求
+
+- 跑测试：`<cmd>`
+- 新功能必须配测试
+- bug fix 必须配回归测试
+
+## 不该改的位置
+
+- `<some-generated-dir>` 自动生成
+- `<vendor>` 第三方代码
+
+## 跨工程通用规则
+
+本工程除了上述项目特化规则外，自动继承 `~/.codebuddy/` 下的：
+
+- 全局 rules（技术偏好）
+- 全局 skills（git-helper / doc-writer / code-review / svg-icon-gen / pdf-toolkit）
+- 全局 MCP 配置
+
+详见 `~/personal-ai-base/README.md`。
